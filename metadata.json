@@ -1,0 +1,5 @@
+{
+  "name": "AdFusion Analytics",
+  "description": "A unified marketing dashboard connecting Meta Ads and Google Ads. It uses Gemini to simulate data retrieval and generate AI-powered performance insights.",
+  "requestFramePermissions": []
+}
